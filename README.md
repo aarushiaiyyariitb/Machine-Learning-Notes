@@ -27,3 +27,5 @@ Lec 10 (Support Vector Machines): https://aarushiaiyyariitb.github.io/Machine-Le
 ## UNSUPERVISED LEARNING:
 
 Lec 11 (Clustering): https://aarushiaiyyariitb.github.io/Machine-Learning-Notes/Lec%20-%2011/
+
+Lec 12 (PCA): https://aarushiaiyyariitb.github.io/Machine-Learning-Notes/Lec%20-%2012/
